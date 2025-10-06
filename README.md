@@ -6,7 +6,7 @@ Aplikasi ini membantu pengguna untuk mengatur, memprioritaskan, dan memantau tug
 
 Dengan tampilan antarmuka visual (GUI), pengguna dapat:
 1. Menambahkan tugas baru dengan nama, deadline, dan kategori kuadran (Q1–Q4)
-2. Menandai tugas selesai / belum selesai (✅ / ⬜)
+2. Menandai tugas selesai / belum selesai 
 3. Menghapus tugas dari daftar
 4. Menyimpan dan membuka daftar tugas dari file CSV
 5. Menyimpan data secara otomatis saat aplikasi ditutup
